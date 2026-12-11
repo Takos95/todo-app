@@ -5,8 +5,7 @@ class Settings(BaseSettings):
 
     database_url:str
 
-    cors_origin:list[str] = ["http://localhost:5173"]
+    cors_origin: list[str] = ["http://localhost:5173"]
 
 
 settings = Settings()
-
