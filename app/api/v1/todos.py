@@ -34,4 +34,4 @@ def delete_todo(todo_id: int, service: TodoServiceDep):
 
 @router.delete("/", status_code=status.HTTP_204_NO_CONTENT)
 def delete_todos(todo_id: int, service: TodoServiceDep):
-    service.clear_all()
+    service.clear_todos()
