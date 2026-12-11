@@ -31,5 +31,5 @@ class TodoService:
         self.repository.delete(todo)
         return True
 
-    def clear_all(self) -> None:
+    def clear_todos(self) -> None:
         self.repository.delete_all()
